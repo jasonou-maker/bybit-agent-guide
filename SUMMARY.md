@@ -1,4 +1,4 @@
-# Summary
+# Table of contents
 
 * [首页 · Bybit 代理成长指南](README.md)
 
@@ -20,7 +20,7 @@
 * [第三步：交易激活](3kicks/activate.md)
 * [活动设计全攻略](3kicks/activities.md)
 
-## 🛠 运营与团队
+## 🛠️ 运营与团队
 
 * [团队管理](ops/team-management.md)
 * [数据分析与迭代](ops/data.md)
